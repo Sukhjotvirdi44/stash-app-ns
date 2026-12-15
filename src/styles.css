@@ -71,16 +71,29 @@
 }
 
 @layer base {
-  * { border-color: var(--color-border); }
-  html { background-color: var(--color-background); }
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    background-color: var(--color-background);
+  }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
   }
-  button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
-  ::selection { background-color: var(--color-accent); color: var(--color-accent-foreground); }
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-accent-foreground);
+  }
 }
 
 @utility text-balance {
@@ -92,17 +105,27 @@
   max-width: 1180px;
   margin-inline: auto;
   padding-inline: 1.25rem;
-  @media (min-width: 640px) { padding-inline: 2rem; }
+  @media (min-width: 640px) {
+    padding-inline: 2rem;
+  }
 }
 
 @utility no-scrollbar {
   scrollbar-width: none;
-  &::-webkit-scrollbar { display: none; }
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 @keyframes rise-in {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @utility animate-rise {

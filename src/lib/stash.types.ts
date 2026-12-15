@@ -1,4 +1,11 @@
-export const CATEGORIES = ["Food", "Clothing", "Tech", "Entertainment", "Transit", "Services"] as const;
+export const CATEGORIES = [
+  "Food",
+  "Clothing",
+  "Tech",
+  "Entertainment",
+  "Transit",
+  "Services",
+] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 export interface Card {

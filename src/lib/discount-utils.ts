@@ -55,7 +55,8 @@ export function filterDiscounts(discounts: Discount[], filters: DiscountFilters)
   const result = discounts.filter((discount) => {
     if (!owned.has(discount.card_id)) return false;
     if (filters.favouritesOnly && !favourites.has(discount.id)) return false;
-    if (filters.category && filters.category !== "All" && discount.category !== filters.category) return false;
+    if (filters.category && filters.category !== "All" && discount.category !== filters.category)
+      return false;
     if (filters.newOnly && !isNewThisWeek(discount, filters.now)) return false;
     return !query || discount.business_name.toLocaleLowerCase().includes(query);
   });
@@ -64,18 +65,23 @@ export function filterDiscounts(discounts: Discount[], filters: DiscountFilters)
     const origin = filters.origin;
     return result.sort(
       (a, b) =>
-        distanceKm(origin, { lat: a.lat, lng: a.lng }) - distanceKm(origin, { lat: b.lat, lng: b.lng }),
+        distanceKm(origin, { lat: a.lat, lng: a.lng }) -
+        distanceKm(origin, { lat: b.lat, lng: b.lng }),
     );
   }
 
   return result.sort((a, b) => {
-    const newDifference = Number(isNewThisWeek(b, filters.now)) - Number(isNewThisWeek(a, filters.now));
+    const newDifference =
+      Number(isNewThisWeek(b, filters.now)) - Number(isNewThisWeek(a, filters.now));
     return newDifference || a.business_name.localeCompare(b.business_name);
   });
 }
 
 export function formatCheckedDate(value: string) {
-  return new Intl.DateTimeFormat("en-CA", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(
-    new Date(`${value}T12:00:00Z`),
-  );
+  return new Intl.DateTimeFormat("en-CA", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${value}T12:00:00Z`));
 }
