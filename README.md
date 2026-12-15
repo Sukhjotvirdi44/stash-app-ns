@@ -1,14 +1,20 @@
-# Welcome to your Lovable project
+# Stash App Ns
+
+build this for me (full PRD attached; it includes a "Prompt to paste into Lovable" section at the end)
+
+Stash is a mobile-friendly web app that shows students every discount they can use, based on the student cards they already own (SPC, ISIC, NSCC student ID, Amazon Prime Student, and others).
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://stash-app-ns.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/65cf27d3-c068-4870-9f8c-1c7643b0fa8f).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +26,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
